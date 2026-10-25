@@ -12,7 +12,7 @@ _Powered by Azure OpenAI GPT-4.1 & a Multi-Agent Architecture, with real-time da
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aryanjstar-181717?style=for-the-badge&logo=github)](https://github.com/Aryanjstar/AURA---THE-FINANCE-AI)
-[![Live Demo](https://img.shields.io/badge/Live-aura--finance--ai.azurewebsites.net-00D4FF?style=for-the-badge)](https://aura-finance-ai.azurewebsites.net)
+[![Live Demo](https://img.shields.io/badge/Live-aura--finance--ai--in.azurewebsites.net-00D4FF?style=for-the-badge)](https://aura-finance-ai-in.azurewebsites.net)
 
 </div>
 
@@ -391,7 +391,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 **Built with ❤️ by Team Trinethra**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aryanjstar-181717?style=for-the-badge&logo=github)](https://github.com/Aryanjstar/AURA---THE-FINANCE-AI)
-[![Live Demo](https://img.shields.io/badge/Live-aura--finance--ai.azurewebsites.net-00D4FF?style=for-the-badge)](https://aura-finance-ai.azurewebsites.net)
+[![Live Demo](https://img.shields.io/badge/Live-aura--finance--ai--in.azurewebsites.net-00D4FF?style=for-the-badge)](https://aura-finance-ai-in.azurewebsites.net)
 
 _Making financial intelligence accessible to everyone_ 🚀
 
